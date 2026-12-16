@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.o
+*.out
+.vscode/*
+!.vscode/settings.json
+
+# Materiale del corso (PDF dei docenti): solo in locale, non pubblicato
+materiale/
