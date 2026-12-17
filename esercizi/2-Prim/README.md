@@ -18,3 +18,20 @@ Testo: `../../materiale/compiti_prima_parte/2-Prim.pdf`. Teoria: dispense §3.5.
 2. Le soluzioni almeno per i file forniti (in `output/`).
 
 Consegna nel modulo "Consegna compiti prima parte" e stampa da portare all'orale.
+
+## Stato: completato
+
+| File | Contenuto |
+|---|---|
+| `src/prim.py` | il programma (liste di adiacenza, coda `heapq` con approccio lazy) |
+| `src/test_prim.py` | test: esempio CLRS delle dispense (costo 37) e casi semplici |
+| `output/MST-10-30.txt` | MST del grafo con 10 nodi (9 archi, costo 20.98) |
+| `output/MST-30-150.txt` | MST del grafo con 30 nodi (29 archi, costo 62.53) |
+| `relazione/relazione_Prim.pdf` | relazione (2 pagine) |
+
+```bash
+cd esercizi/2-Prim
+python3 src/test_prim.py
+python3 src/prim.py data/Grafo-10-30.txt output/MST-10-30.txt
+python3 src/prim.py data/Grafo-30-150.txt output/MST-30-150.txt
+```
