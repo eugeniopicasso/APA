@@ -1,0 +1,45 @@
+Stato iniziale degli amici onesti (1, 2, 3): (P, P, C)   [C = centro, P = periferia]
+
+Primo round: tutti i casi
+messaggi del dispettoso -> 1, 2, 3 | moneta | nuovo stato | esito
+(P, P, P) | testa | (P, P, P) | accordo sul cinema in periferia
+(P, P, P) | croce | (P, P, P) | accordo sul cinema in periferia
+(P, P, C) | testa | (P, P, C) | nessun accordo
+(P, P, C) | croce | (P, P, P) | accordo sul cinema in periferia
+(P, C, P) | testa | (P, C, P) | nessun accordo
+(P, C, P) | croce | (P, P, P) | accordo sul cinema in periferia
+(P, C, C) | testa | (P, C, C) | nessun accordo
+(P, C, C) | croce | (P, P, P) | accordo sul cinema in periferia
+(C, P, P) | testa | (C, P, P) | nessun accordo
+(C, P, P) | croce | (P, P, P) | accordo sul cinema in periferia
+(C, P, C) | testa | (C, P, C) | nessun accordo
+(C, P, C) | croce | (P, P, P) | accordo sul cinema in periferia
+(C, C, P) | testa | (C, C, P) | nessun accordo
+(C, C, P) | croce | (P, P, P) | accordo sul cinema in periferia
+(C, C, C) | testa | (C, C, C) | accordo sul cinema in centro
+(C, C, C) | croce | (P, P, P) | accordo sul cinema in periferia
+
+A. Periferia senza bisogno della moneta: il dispettoso manda P a tutti
+  inizio: (P, P, C)
+  round 1: dispettoso manda (P, P, P), moneta testa -> (P, P, P)  ACCORDO: periferia
+
+B. Periferia grazie alla moneta: il dispettoso manda C a tutti, esce croce
+  inizio: (P, P, C)
+  round 1: dispettoso manda (C, C, C), moneta croce -> (P, P, P)  ACCORDO: periferia
+
+C. Centro grazie alla moneta: il dispettoso manda C a tutti, esce testa
+  inizio: (P, P, C)
+  round 1: dispettoso manda (C, C, C), moneta testa -> (C, C, C)  ACCORDO: centro
+
+D. Centro in due round guidato dal dispettoso
+  inizio: (P, P, C)
+  round 1: dispettoso manda (P, C, C), moneta testa -> (P, C, C)
+  round 2: dispettoso manda (C, C, C), moneta croce -> (C, C, C)  ACCORDO: centro
+
+E. Il dispettoso ritarda l'accordo per due round, poi la moneta chiude sulla periferia
+  inizio: (P, P, C)
+  round 1: dispettoso manda (C, P, C), moneta testa -> (C, P, C)
+  round 2: dispettoso manda (P, C, P), moneta croce -> (P, C, P)
+  round 3: dispettoso manda (C, C, C), moneta croce -> (P, P, P)  ACCORDO: periferia
+
+Verifica: da ogni stato senza accordo e per ogni scelta del dispettoso, almeno un esito della moneta porta all'accordo: True

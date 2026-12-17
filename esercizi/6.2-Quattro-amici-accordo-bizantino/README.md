@@ -9,3 +9,18 @@ Prima rispondi alle domande in fondo al capitolo.
 **Elaborato:** descrivi a parole (a) il problema, (b) come funziona MCByzantineAgreement, (c) i risultati.
 
 File da caricare: `CognomeNome.pdf`, nel modulo "Compito 6.2".
+
+## Stato: completato
+
+| File | Contenuto |
+|---|---|
+| `src/bizantino.py` | un round di MCByzantineAgreement (Algoritmo 6.1) per n = 4 e f = 1, tabella dei 16 casi del primo round, scenari |
+| `src/test_bizantino.py` | test: maggioranza e pareggio, soglia T = 3, scenari chiave, stabilità dell'accordo |
+| `output/scenari.txt` | tabella e scenari prodotti dal programma |
+| `relazione/PicassoEugenio.pdf` | elaborato da caricare nel modulo "Compito 6.2" |
+
+```bash
+cd esercizi/6.2-Quattro-amici-accordo-bizantino/src
+python3 test_bizantino.py
+python3 bizantino.py
+```
