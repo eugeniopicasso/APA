@@ -11,3 +11,20 @@ Testo: `../../materiale/noteAR2026.pdf`, capitolo 8 "Verifiche di uguaglianza", 
 **Elaborato:** descrivi a parole (a) il problema, (b) come funziona MCStringEqualityVerifier, (c) i risultati.
 
 File da caricare: `CognomeNome.pdf`, nel modulo "File piccolo ma non troppo piccoli".
+
+## Stato: completato
+
+| File | Contenuto |
+|---|---|
+| `src/fingerprint.py` | MCStringEqualityVerifier (Algoritmo 8.2), crivello di Eratostene, impronte, elenco dei file b |
+| `src/test_fingerprint.py` | test: crivello (π(900) = 154), conversioni binarie, algoritmo, confronto a forza bruta su file di 10 bit |
+| `src/compito_82.py` | sceglie a e p, conta tutti i file b, analizza l'errore e la probabilità del primo uguale |
+| `output/file_a.txt` | il file a (30 bit) |
+| `output/risultati_82.txt` | riepilogo dei risultati |
+| `relazione/PicassoEugenio.pdf` | elaborato da caricare nel modulo "File piccolo ma non troppo piccoli" |
+
+```bash
+cd esercizi/8.2-File-piccoli-ma-non-troppo/src
+python3 test_fingerprint.py
+python3 compito_82.py
+```

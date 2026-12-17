@@ -37,7 +37,7 @@ I numeri di pagina si riferiscono a `materiale/noteAR2026.pdf` (versione finale 
 - [x] 2.1 – QuickSort LV/MC: esperimenti, istogramma, relazione (PicassoEugenio.pdf da caricare)
 - [x] 6.2 – Quattro amici: scenari di accordo su centro e su periferia, relazione (PicassoEugenio.pdf da caricare)
 - [x] 7.1 – 65: output del test per a = 2..63, H(65), testimoni, relazione (PicassoEugenio.pdf da caricare)
-- [ ] 8.2 – File piccoli: tutti i file b che passano il test, probabilità del primo uguale, relazione
+- [x] 8.2 – File piccoli: tutti i file b che passano il test, probabilità del primo uguale, relazione (PicassoEugenio.pdf da caricare)
 - [ ] Iscrizione all'appello
 
 ## Struttura

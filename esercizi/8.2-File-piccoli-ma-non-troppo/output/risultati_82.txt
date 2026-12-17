@@ -1,0 +1,48 @@
+Numeri primi tra 2 e 900: 154
+File a (30 bit): 010010100001100011001111111001  = 310785017
+Primo p campionato: 701
+Impronta f(a) = a mod p = 172
+
+File b con output 'probabilmente uguali': b = 172 + k * 701,  k = 0, 1, ..., 1531728
+Numero di file b (contati uno per uno): 1531729
+Numero di file b (formula (2^30 - 1 - r) // p + 1): 1531729
+Frazione di tutti i 2^30 file: 0.001427  (circa 1/p = 0.001427)
+Il file a stesso e' tra questi (k = 443345)
+
+Primi 10 file b:
+  000000000000000000000010101100  = 172
+  000000000000000000001101101001  = 873
+  000000000000000000011000100110  = 1574
+  000000000000000000100011100011  = 2275
+  000000000000000000101110100000  = 2976
+  000000000000000000111001011101  = 3677
+  000000000000000001000100011010  = 4378
+  000000000000000001001111010111  = 5079
+  000000000000000001011010010100  = 5780
+  000000000000000001100101010001  = 6481
+Ultimi 10 file b:
+  111111111111111110011000010111  = 1073735191
+  111111111111111110100011010100  = 1073735892
+  111111111111111110101110010001  = 1073736593
+  111111111111111110111001001110  = 1073737294
+  111111111111111111000100001011  = 1073737995
+  111111111111111111001111001000  = 1073738696
+  111111111111111111011010000101  = 1073739397
+  111111111111111111100101000010  = 1073740098
+  111111111111111111101111111111  = 1073740799
+  111111111111111111111010111100  = 1073741500
+
+Verifica con MCStringEqualityVerifier su file della progressione e fuori: True
+
+Probabilita' di errore per una coppia fissata a != b (al variare di p tra i 154 primi):
+  b differisce da a di 1: primi che dividono |a - b| = [] -> P(errore) = 0/154 = 0.0
+  b differisce da a di p: primi che dividono |a - b| = [701] -> P(errore) = 1/154 = 0.0065
+  |a - b| = 2*3*5*7*11*13*17*19*23 = 223092870: primi che dividono |a - b| = [2, 3, 5, 7, 11, 13, 17, 19, 23] -> P(errore) = 9/154 = 0.0584
+  Al massimo 9 primi distinti dividono un numero minore di 2^30 -> P(errore) <= 9/154 = 0.0584
+  Stima delle note P(l) = 2 ln l / l = 0.2267
+
+Probabilita' che un'altra relazione usi lo stesso primo p: 1/154 = 0.00649
+  almeno una tra 10 altre relazioni: 1 - (153/154)^10 = 0.0631
+  almeno una tra 20 altre relazioni: 1 - (153/154)^20 = 0.1222
+  almeno una tra 30 altre relazioni: 1 - (153/154)^30 = 0.1775
+  almeno una tra 50 altre relazioni: 1 - (153/154)^50 = 0.278
