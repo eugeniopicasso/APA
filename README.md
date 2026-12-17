@@ -32,7 +32,7 @@ I numeri di pagina si riferiscono a `materiale/noteAR2026.pdf` (versione finale 
 
 ### Checklist
 
-- [ ] 1 – LCS: codice, soluzioni sui file forniti, relazione 1-3 pagine
+- [x] 1 – LCS: codice, soluzioni sui file forniti, relazione 1-3 pagine (da caricare nel modulo e stampare)
 - [ ] 2 – Prim: codice, soluzioni sui file forniti, relazione 1-3 pagine
 - [ ] 2.1 – QuickSort LV/MC: esperimenti, istogramma, relazione
 - [ ] 6.2 – Quattro amici: scenari di accordo su centro e su periferia, relazione

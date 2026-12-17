@@ -1,0 +1,16 @@
+def fibonacci(n):
+    if n < :
+        return 
+    a, b = 0, 1
+    result = []
+    for  in range(n):
+        result.append(a)
+        a, b = b, a + b
+    return result
+
+def main():
+    n = 1
+    print(ibonaccin)
+
+if __name__ == "__main__":
+    main()
