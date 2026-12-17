@@ -1,0 +1,17 @@
+n = 10000, run R = 100000
+Media empirica mu        = 155773.3
+Valore atteso teorico    = 155771.7  (formula (2))
+2 n ln n (approssimato)  = 184206.8
+Deviazione standard      = 6467.8  (4.15% di mu)
+Minimo / massimo         = 139537 / 204820
+Massimo / mu             = 1.315
+2 mu                     = 311546.6
+Run entro +-5% di mu     = 79769 (79.77%)
+Run entro +-10% di mu    = 97717 (97.72%)
+Run con X >= 2 mu        = 0
+P(X >= 2 mu) empirica    = 0.0
+Limite di Markov (3)     = 0.5
+Soglia epsilon (4)       = 1e-05  -> verificata: True
+P(successo MCQuickSort(S,3)) con Markov = 1 - (1/2)^3 = 0.875
+P(successo MCQuickSort(S,3)) con (4)    = 1 - (1e-5)^3 = 1 - 1e-15
+Prova MCQuickSort(S,3), limite 2 mu: 1000 successi su 1000; run usati: 1 -> 1000, 2 -> 0, 3 -> 0

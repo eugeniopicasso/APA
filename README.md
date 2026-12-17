@@ -34,7 +34,7 @@ I numeri di pagina si riferiscono a `materiale/noteAR2026.pdf` (versione finale 
 
 - [x] 1 – LCS: codice, soluzioni sui file forniti, relazione 1-3 pagine (da caricare nel modulo e stampare)
 - [x] 2 – Prim: codice, soluzioni sui file forniti, relazione 1-3 pagine (da caricare nel modulo e stampare)
-- [ ] 2.1 – QuickSort LV/MC: esperimenti, istogramma, relazione
+- [x] 2.1 – QuickSort LV/MC: esperimenti, istogramma, relazione (PicassoEugenio.pdf da caricare)
 - [ ] 6.2 – Quattro amici: scenari di accordo su centro e su periferia, relazione
 - [ ] 7.1 – 65: output del test per a = 2..63, H(65), testimoni, relazione
 - [ ] 8.2 – File piccoli: tutti i file b che passano il test, probabilità del primo uguale, relazione
